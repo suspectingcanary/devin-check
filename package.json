@@ -1,0 +1,28 @@
+{
+  "name": "devin-check",
+  "version": "0.2.0",
+  "description": "Devin check-in tool \u2014 checks toolchain + session health, prints a fix list",
+  "bin": {
+    "devin-check": "./bin/devin-check.js"
+  },
+  "scripts": {
+    "doctor": "node bin/devin-check.js doctor",
+    "setup": "sh scripts/setup.sh",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suspectingcanary/devin-check.git"
+  },
+  "keywords": [
+    "devin",
+    "dev-environment",
+    "doctor",
+    "check-in",
+    "cli"
+  ]
+}
