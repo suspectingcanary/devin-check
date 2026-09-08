@@ -1,7 +1,7 @@
 {
   "name": "devin-check",
-  "version": "0.2.0",
-  "description": "Devin session check-in — environment health",
+  "version": "0.4.0",
+  "description": "Devin session check-in — environment health + seat sync",
   "author": { "name": "Cognition" },
   "skills": ["skills"]
 }

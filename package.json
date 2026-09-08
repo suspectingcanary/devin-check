@@ -1,6 +1,6 @@
 {
   "name": "devin-check",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Devin check-in tool \u2014 checks toolchain + session health, prints a fix list",
   "bin": {
     "devin-check": "./bin/devin-check.js"
