@@ -10,3 +10,7 @@
 ## 0.4.0
 - helper service install (setup.sh / setup.ps1)
 - plugin manifest for devin sessions
+
+## 0.4.1
+- add `devin-check doctor --json` for CI parsing
+- ps1 setup script: don't recreate the scheduled task if it already exists
