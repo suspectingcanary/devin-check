@@ -14,3 +14,7 @@
 ## 0.4.1
 - add `devin-check doctor --json` for CI parsing
 - ps1 setup script: don't recreate the scheduled task if it already exists
+
+## 0.4.2
+- fix: ssh-agent check was inverted on macOS (always reported ok)
+- feat: warn when git identity is missing instead of failing hard
