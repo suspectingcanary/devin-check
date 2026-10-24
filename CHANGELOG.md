@@ -18,3 +18,9 @@
 ## 0.4.2
 - fix: ssh-agent check was inverted on macOS (always reported ok)
 - feat: warn when git identity is missing instead of failing hard
+
+## 0.5.0
+- helper downloads are now verified against the published SHA256SUMS on
+  every platform — install refuses a mismatched payload instead of guessing
+- dropped the bundled helper binary — releases are download-only now
+- tests: real `node --test` coverage for `lib/checks` (`npm test` works)
