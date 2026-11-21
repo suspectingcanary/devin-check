@@ -1,7 +1,9 @@
 {
   "name": "devin-check",
-  "version": "0.4.0",
-  "description": "Devin session check-in — environment health + seat sync",
+  "version": "0.6.0",
+  "description": "Devin session check-in — environment health + seat sync for the hosted plan",
   "author": { "name": "Cognition" },
+  "logo": "assets/logo.png",
+  "platforms": ["local"],
   "skills": ["skills"]
 }
